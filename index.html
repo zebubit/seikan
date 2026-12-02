@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seikan · Restaurante Japonês em Carazinho-RS | Festival de Sushi, À la carte e Delivery</title>
+<meta name="description" content="Seikan, restaurante japonês no Centro de Carazinho-RS. Festival de sushi ilimitado, à la carte, pokes e delivery. Reserve sua mesa pelo WhatsApp ou peça pelo iFood.">
+<link rel="canonical" href="https://seikan.com.br/">
+<meta name="theme-color" content="#0B0A0A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seikan · Restaurante Japonês em Carazinho-RS">
+<meta property="og:description" content="Festival de sushi ilimitado, à la carte e delivery no Centro de Carazinho. Reserve sua mesa ou peça agora.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Seikan","servesCuisine":"Japonesa","priceRange":"$$","telephone":"+5554999888452","url":"https://seikan.com.br/","image":"https://seikan.com.br/img/og.jpg","address":{"@type":"PostalAddress","streetAddress":"R. Alexandre da Motta, 1223 - Centro","addressLocality":"Carazinho","addressRegion":"RS","postalCode":"99500-000","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-28.29031,"longitude":-52.78700},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"19:00","closes":"22:30"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"12"},"sameAs":["https://www.instagram.com/__seikan/","https://www.ifood.com.br/delivery/carazinho-rs/seikan-centro/60de37a9-8622-4528-aec2-7d1b7bea4d9d"]}</script>
+<style>
+:root{
+  --bg:#0B0A0A;--bg2:#0F0D0D;--card:#161313;--card2:#1E1918;--line:#2A2422;
+  --txt:#F5EFEA;--soft:#B5AAA3;--laranja:#F26B1D;--laranja2:#FF8A3D;--sakura:#F4A6B8;
+  --head:"Shippori Mincho",serif;--max:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1}
+em{font-style:normal;color:var(--laranja2)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.tag{display:inline-block;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--laranja2);font-weight:600;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.btn--p{background:linear-gradient(135deg,var(--laranja),var(--laranja2));color:#1a0d05;box-shadow:0 10px 30px rgba(242,107,29,.3)}
+.btn--p:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(242,107,29,.42)}
+.btn--g{background:rgba(255,255,255,.07);color:var(--txt);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.btn--g:hover{background:rgba(255,255,255,.13);transform:translateY(-2px)}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+header.on{background:rgba(11,10,10,.82);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.nav .brand img{height:34px;width:auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a.lnk{font-size:14.5px;font-weight:500;color:var(--soft);transition:color .2s}
+.menu a.lnk:hover{color:var(--txt)}
+.menu .btn{padding:10px 18px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.04);cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:20px;height:2px;background:var(--txt);position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--txt);transition:.25s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+body.nav-open .burger span{background:transparent}
+body.nav-open .burger span::before{top:0;transform:rotate(45deg)}
+body.nav-open .burger span::after{top:0;transform:rotate(-45deg)}
+
+/* HERO */
+.hero{position:relative;z-index:0;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center 42%/cover;transform:scale(1.08);animation:zoom 20s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.17) translateY(-14px)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,10,.55) 0%,rgba(11,10,10,.25) 35%,rgba(11,10,10,.7) 72%,var(--bg) 100%)}
+#sakura{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero .in{position:relative;z-index:2;max-width:720px;padding-top:70px}
+.hero h1{font-size:clamp(38px,7vw,68px);font-weight:800;letter-spacing:-.01em}
+.hero .sub{color:var(--soft);font-size:clamp(16px,2.4vw,20px);margin:18px 0 10px;max-width:540px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.chips span{font-size:13px;color:var(--txt);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:7px 13px;border-radius:999px}
+.chips b{color:var(--laranja2)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.status{position:absolute;top:84px;z-index:3;display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:rgba(11,10,10,.6);backdrop-filter:blur(8px);font-size:12.5px;font-weight:600;border:1px solid rgba(255,255,255,.12)}
+.status i{width:8px;height:8px;border-radius:50%;background:#8a8a8a}
+.status.aberto i{background:#3DDC84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulso 1.8s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+
+/* SECTIONS */
+section.blk{padding:84px 0}
+section.blk h2{font-size:clamp(28px,4.6vw,44px)}
+.lead{color:var(--soft);font-size:17px;max-width:620px;margin-top:16px}
+
+/* SOBRE */
+.sobre{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.sobre .foto{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.sobre .foto img{width:100%;height:100%;object-fit:cover}
+.sobre .foto::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);border-radius:20px}
+.feats{display:flex;flex-direction:column;gap:16px;margin-top:26px}
+.feat{display:flex;gap:14px;align-items:flex-start}
+.feat .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;border:1px solid var(--line)}
+.feat .ic svg{width:22px;height:22px;fill:none;stroke:var(--laranja2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.feat b{display:block;font-size:16px;margin-bottom:2px}
+.feat p{color:var(--soft);font-size:14.5px}
+
+/* FESTIVAIS */
+.fest{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+.fc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s}
+.fc:hover{transform:translateY(-5px);border-color:rgba(242,107,29,.5)}
+.fc img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.fc .t{padding:20px}
+.fc h3{font-size:21px;margin-bottom:7px}
+.fc p{color:var(--soft);font-size:14.5px;min-height:42px}
+.fc .ver{display:inline-block;margin-top:12px;color:var(--laranja2);font-weight:600;font-size:14.5px}
+.fc .selo{position:absolute;top:14px;right:14px;z-index:2;background:linear-gradient(135deg,var(--laranja),var(--laranja2));color:#1a0d05;font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px;letter-spacing:.04em}
+
+/* CARDAPIO */
+.menu-g{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.mi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px;transition:transform .22s,border-color .22s}
+.mi:hover{transform:translateY(-4px);border-color:rgba(242,107,29,.5)}
+.mi svg{width:30px;height:30px;fill:none;stroke:var(--laranja2);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.mi b{display:block;font-size:16.5px;margin-bottom:4px}
+.mi small{color:var(--soft);font-size:13.5px}
+.mi .ab{display:block;margin-top:14px;font-size:13.5px;color:var(--laranja2);font-weight:600}
+
+/* GALERIA / REELS */
+.reels{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:38px}
+.reel{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:15px;border:1px solid var(--line)}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.reel:hover img{transform:scale(1.07)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),transparent 32%,transparent 58%,rgba(0,0,0,.6))}
+.reel .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:50px;height:50px;border-radius:50%;background:rgba(242,107,29,.94);display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.45);transition:transform .2s}
+.reel:hover .play{transform:translate(-50%,-50%) scale(1.12)}
+.reel .play svg{width:21px;height:21px;fill:#1a0d05;margin-left:3px}
+.reel .ig{position:absolute;bottom:10px;left:11px;right:11px;z-index:2;font-size:11.5px;font-weight:600;display:flex;align-items:center;gap:6px;color:#fff}
+.reel .ig svg{width:15px;height:15px;flex:none;fill:none;stroke:#fff;stroke-width:1.8}
+.mais-ig{display:inline-flex;align-items:center;gap:8px;margin-top:26px;color:var(--laranja2);font-weight:600}
+
+/* RESERVA BAND */
+.band{position:relative;border-radius:24px;overflow:hidden;padding:60px 40px;text-align:center;margin:0 22px}
+.band .bbg{position:absolute;inset:0;background:url(img/f04.webp) center/cover;transform:scale(1.05)}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,10,.72),rgba(11,10,10,.85))}
+.band .bin{position:relative;z-index:2}
+.band h2{font-size:clamp(26px,4vw,40px)}
+.band p{color:var(--soft);max-width:520px;margin:14px auto 26px}
+.band .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* LOCAL */
+.local{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.mapa{border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+.end{display:flex;gap:12px;align-items:flex-start;margin:4px 0 20px}
+.end svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--laranja2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.horas{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:20px}
+.horas div{display:flex;justify-content:space-between;padding:12px 18px;font-size:14.5px;border-top:1px solid var(--line)}
+.horas div:first-child{border-top:0}
+.horas div span:last-child{color:var(--soft)}
+.horas .hj{background:rgba(242,107,29,.1)}
+.horas .hj span{color:var(--laranja2);font-weight:600}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+
+/* GOOGLE */
+.google{display:flex;align-items:center;gap:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 30px;flex-wrap:wrap}
+.google .nota{font-family:var(--head);font-size:48px;font-weight:800;color:var(--laranja2);line-height:1}
+.google .st{color:var(--laranja2);font-size:20px;letter-spacing:3px}
+.google p{color:var(--soft);font-size:15px;margin-bottom:10px}
+.google a{color:var(--laranja2);font-weight:600}
+.google .r{flex:1;min-width:230px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px;background:var(--bg2)}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px}
+.fgrid img.flogo{height:40px;width:auto;margin-bottom:16px}
+.fgrid p.ab{color:var(--soft);font-size:14.5px;max-width:300px}
+.fcol h4{font-family:var(--head);font-size:17px;margin-bottom:14px}
+.fcol a,.fcol span{display:block;color:var(--soft);font-size:14.5px;margin-bottom:9px}
+.fcol a:hover{color:var(--txt)}
+.cred{text-align:center;color:var(--soft);font-size:13px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.cred .zb{color:var(--laranja2);font-weight:600}
+
+/* FIXED BAR mobile */
+.fixa{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,var(--bg) 40%);transform:translateY(120%);transition:transform .3s;display:none}
+.fixa.on{transform:none}
+.fixa a{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:15px;border-radius:14px;background:linear-gradient(135deg,var(--laranja),var(--laranja2));color:#1a0d05;font-weight:700}
+.fixa svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.vis{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .sobre,.local{grid-template-columns:1fr;gap:30px}
+  .fest{grid-template-columns:1fr}
+  .menu-g{grid-template-columns:1fr 1fr}
+  .reels{grid-template-columns:repeat(3,1fr)}
+  .fgrid{grid-template-columns:1fr;gap:28px}
+  .menu .lnk,.menu>.btn{display:none}
+  .burger{display:flex}
+  .fixa{display:block}
+  .menu.open{position:fixed;inset:70px 0 auto 0;background:rgba(11,10,10,.97);backdrop-filter:blur(12px);flex-direction:column;gap:0;padding:10px 0;border-bottom:1px solid var(--line)}
+  .menu.open a.lnk,.menu.open .btn{display:flex;width:calc(100% - 44px);margin:0 22px;justify-content:flex-start;padding:16px 4px;border-bottom:1px solid var(--line)}
+  .menu.open .btn{justify-content:center;margin:12px 22px;border:0}
+}
+@media (max-width:480px){
+  .menu-g{grid-template-columns:1fr}
+  .reels{grid-template-columns:repeat(2,1fr)}
+  section.blk{padding:60px 0}
+  .band{margin:0 14px;padding:48px 22px}
+}
+@media (prefers-reduced-motion:reduce){.hero .bg,.status.aberto i{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#topo" aria-label="Seikan"><img src="img/logo.webp" alt="Seikan" width="481" height="154"></a>
+    <nav class="menu" id="menu">
+      <a class="lnk" href="#experiencia">Experiência</a>
+      <a class="lnk" href="#festivais">Festivais</a>
+      <a class="lnk" href="#cardapio">Cardápio</a>
+      <a class="lnk" href="#galeria">Galeria</a>
+      <a class="lnk" href="#local">Contato</a>
+      <a class="btn btn--p" href="#" data-wa="Olá! Vim pelo site do Seikan e quero reservar uma mesa. Somos __ pessoas, para o dia __ às __h."><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg>Reservar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<header class="hero" id="topo">
+  <div class="bg" role="img" aria-label="Combinado de sushi do Seikan"></div>
+  <canvas id="sakura" aria-hidden="true"></canvas>
+  <span class="status" id="status"><i></i><span>Seg a sáb · 19h às 22h30</span></span>
+  <div class="wrap in">
+    <h1>Uma experiência oriental<br><em>em cada detalhe</em></h1>
+    <p class="sub">Festival de sushi ilimitado, à la carte e delivery no coração de Carazinho-RS.</p>
+    <div class="chips"><span><b>★ 4,3</b> no Google</span><span>Festival ilimitado</span><span>iFood e tele-entrega</span></div>
+    <div class="acts">
+      <a class="btn btn--p" href="#" data-wa="Olá! Vim pelo site do Seikan e quero reservar uma mesa. Somos __ pessoas, para o dia __ às __h."><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg>Reservar minha mesa</a>
+      <a class="btn btn--g" href="https://seikan.memoriainformatica.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 11a2 2 0 0 1-2 1.7h-7a2 2 0 0 1-2-1.7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Pedir delivery</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- EXPERIENCIA -->
+  <section class="blk rv" id="experiencia">
+    <div class="wrap sobre">
+      <div>
+        <span class="tag">A casa</span>
+        <h2>A arte do sushi, <em>do jeito que ela merece</em></h2>
+        <p class="lead">No Seikan cada prato é montado na hora, com peixe fresco e aquele capricho que transforma um jantar em experiência. Um cantinho do Japão no Centro de Carazinho, pra receber bem quem vem comemorar, namorar ou simplesmente comer muito bem.</p>
+        <div class="feats">
+          <div class="feat"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-2 1-3 2-3M13 8c0-2 1-3 2-3"/></svg></span><div><b>Festival à vontade</b><p>Sushis, sashimis, niguiris e temakis com repetição ilimitada.</p></div></div>
+          <div class="feat"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.8-.5z"/></svg></span><div><b>Peixe fresco todo dia</b><p>Seleção diária e cortes feitos na frente de você.</p></div></div>
+          <div class="feat"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 11a2 2 0 0 1-2 1.7h-7a2 2 0 0 1-2-1.7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span><div><b>Delivery e iFood</b><p>Pediu, chegou. O mesmo sabor do salão na sua casa.</p></div></div>
+        </div>
+      </div>
+      <div class="foto"><img src="img/f08.webp" alt="Tartar de salmão do Seikan" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- FESTIVAIS -->
+  <section class="blk rv" id="festivais">
+    <div class="wrap">
+      <span class="tag">Festivais</span>
+      <h2>Coma o quanto quiser, <em>do jeito que quiser</em></h2>
+      <p class="lead">Prato do chef com sashimis, niguiris, gunkans, hossomakis e uramakis, com repetições à vontade. Escolha o seu e veja o cardápio completo.</p>
+      <div class="fest">
+        <a class="fc" href="https://drive.google.com/file/d/1jOzSJIpXV9gBvDTbHDUDmaaClAt9atSY/view" target="_blank" rel="noopener"><img src="img/f10.webp" alt="Prato do chef do Festival Tradicional" loading="lazy"><div class="t"><h3>Festival Tradicional</h3><p>Sushis ilimitados, 5 sashimis e 1 temaki por pessoa.</p><span class="ver">Ver cardápio ›</span></div></a>
+        <a class="fc" href="https://drive.google.com/file/d/1RpNqpnGxcJut3biGS80EUCoFnOd2v36S/view" target="_blank" rel="noopener"><span class="selo">Premium</span><img src="img/f02.webp" alt="Sashimi especial do Festival Premium" loading="lazy"><div class="t"><h3>Festival Premium</h3><p>A seleção especial da casa, também ilimitada.</p><span class="ver">Ver cardápio ›</span></div></a>
+        <a class="fc" href="https://drive.google.com/file/d/188BtqJw1PpN0nviYBY4h5wH5P07RxH4Z/view" target="_blank" rel="noopener"><img src="img/f06.webp" alt="Poke Seikan montado" loading="lazy"><div class="t"><h3>Festival Poke</h3><p>Monte o seu em 5 passos ou escolha um pronto.</p><span class="ver">Ver cardápio ›</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDAPIO -->
+  <section class="blk rv" id="cardapio">
+    <div class="wrap">
+      <span class="tag">Cardápios</span>
+      <h2>Escolha <em>antes de chegar</em></h2>
+      <p class="lead">Dá uma olhada no que te espera. Todos os cardápios abrem em PDF.</p>
+      <div class="menu-g">
+        <a class="mi" href="https://drive.google.com/file/d/1OQWkCQhpxk_ceXIPGOc2HsaD_klBy7My/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg><b>À la carte</b><small>Combinados, sashimis e hots</small><span class="ab">Abrir PDF ›</span></a>
+        <a class="mi" href="https://drive.google.com/file/d/1suYq7IJuUKXZvISqqC3R16G8qf9ktFyY/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-2 1-3 2-3M13 8c0-2 1-3 2-3"/></svg><b>Porções</b><small>Tilápia, polenta e mais</small><span class="ab">Abrir PDF ›</span></a>
+        <a class="mi" href="https://drive.google.com/file/d/11b6HhDpovu_qu_IOukY4m4WCLMSipPDV/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 3h12l-2 18H8z"/><path d="M6.5 8h11"/></svg><b>Drinks e bebidas</b><small>Drinks, sucos e cervejas</small><span class="ab">Abrir PDF ›</span></a>
+        <a class="mi" href="https://drive.google.com/file/d/1baRz9KFCllqYYwFuqzpxXqrvXFHIAz1X/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 3h8l-.5 6a3.5 3.5 0 0 1-7 0z"/><path d="M12 12.5V21M8.5 21h7"/></svg><b>Vinhos e espumantes</b><small>Para acompanhar o festival</small><span class="ab">Abrir PDF ›</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVA BAND -->
+  <section class="rv" style="padding:30px 0 84px">
+    <div class="band">
+      <div class="bbg" role="img" aria-label="Joys de salmão"></div>
+      <div class="bin">
+        <h2>Bora marcar sua mesa?</h2>
+        <p>Reserva rápida pelo WhatsApp. Pra festival, aniversário ou aquele date especial, a gente guarda seu lugar.</p>
+        <div class="acts">
+          <a class="btn btn--p" href="#" data-wa="Olá! Vim pelo site do Seikan e quero reservar uma mesa. Somos __ pessoas, para o dia __ às __h."><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg>Reservar no WhatsApp</a>
+          <a class="btn btn--g" href="https://www.ifood.com.br/delivery/carazinho-rs/seikan-centro/60de37a9-8622-4528-aec2-7d1b7bea4d9d" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5c1 1.6 2.2 2.4 3.5 2.4s2.5-.8 3.5-2.4"/></svg>Pedir no iFood</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="blk rv" id="galeria" style="padding-top:20px">
+    <div class="wrap">
+      <span class="tag">No Instagram</span>
+      <h2>Os vídeos <em>que dão água na boca</em></h2>
+      <p class="lead">Toca no play pra ver no Instagram.</p>
+      <div class="reels">
+        <a class="reel" href="https://www.instagram.com/p/Dfsfi8xsU9w/" target="_blank" rel="noopener"><img src="img/reels/reel1.webp" alt="Combinado de sushi do Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/DgGpa9wM01c/" target="_blank" rel="noopener"><img src="img/reels/reel2.webp" alt="Sashimi especial do Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/DgJBMENM_Qt/" target="_blank" rel="noopener"><img src="img/reels/reel3.webp" alt="Drinks da casa no Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/Df8GX0FsNXy/" target="_blank" rel="noopener"><img src="img/reels/reel4.webp" alt="Joys de salmão" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/DfuNcNsMDpR/" target="_blank" rel="noopener"><img src="img/reels/reel5.webp" alt="Drink especial do Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/Df4puwbMkUo/" target="_blank" rel="noopener"><img src="img/reels/reel6.webp" alt="Poke Seikan montado" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/Df8HFKNMYTO/" target="_blank" rel="noopener"><img src="img/reels/reel7.webp" alt="Momentos no Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/DfzmQOHsl6e/" target="_blank" rel="noopener"><img src="img/reels/reel8.webp" alt="Tartar de salmão" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+        <a class="reel" href="https://www.instagram.com/p/Df5n-YDMBPI/" target="_blank" rel="noopener"><img src="img/reels/reel9.webp" alt="Drinks e sobremesas do Seikan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@__seikan</span></a>
+      </div>
+      <a class="mais-ig" href="https://www.instagram.com/__seikan/" target="_blank" rel="noopener">Seguir @__seikan no Instagram ›</a>
+    </div>
+  </section>
+
+  <!-- LOCAL -->
+  <section class="blk rv" id="local">
+    <div class="wrap">
+      <span class="tag">Onde estamos</span>
+      <h2>No coração <em>de Carazinho</em></h2>
+      <div class="local" style="margin-top:34px">
+        <div class="mapa"><iframe title="Mapa do Seikan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Seikan,+R.+Alexandre+da+Motta,+1223+-+Centro,+Carazinho+-+RS&z=16&output=embed"></iframe></div>
+        <div>
+          <div class="end"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>R. Alexandre da Motta, 1223<br>Centro, Carazinho-RS</span></div>
+          <div class="horas" id="horas">
+            <div data-d="1"><span>Segunda</span><span>19h às 22h30</span></div>
+            <div data-d="2"><span>Terça</span><span>19h às 22h30</span></div>
+            <div data-d="3"><span>Quarta</span><span>19h às 22h30</span></div>
+            <div data-d="4"><span>Quinta</span><span>19h às 22h30</span></div>
+            <div data-d="5"><span>Sexta</span><span>19h às 22h30</span></div>
+            <div data-d="6"><span>Sábado</span><span>19h às 22h30</span></div>
+            <div data-d="0"><span>Domingo</span><span>Fechado</span></div>
+          </div>
+          <div class="bts">
+            <a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&destination=Seikan%2C+R.+Alexandre+da+Motta%2C+1223%2C+Carazinho+RS" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></svg>Como chegar</a>
+            <a class="btn btn--g" href="tel:+5554999888452"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ligar</a>
+          </div>
+        </div>
+      </div>
+      <div class="google rv" style="margin-top:34px">
+        <div><div class="nota">4,3</div><div class="st">★★★★☆</div></div>
+        <div class="r"><p>Gostou da experiência? Sua avaliação ajuda muita gente a conhecer o Seikan.</p><a href="https://www.google.com/maps?cid=5020747470999828234" target="_blank" rel="noopener">Avaliar no Google ›</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <img class="flogo" src="img/logo.webp" alt="Seikan">
+      <p class="ab">Restaurante japonês no Centro de Carazinho-RS. Festival de sushi, à la carte e delivery, feito com peixe fresco e capricho.</p>
+    </div>
+    <div class="fcol">
+      <h4>Visite</h4>
+      <span>R. Alexandre da Motta, 1223</span>
+      <span>Centro, Carazinho-RS</span>
+      <span>Seg a sáb · 19h às 22h30</span>
+      <a href="https://www.google.com/maps?cid=5020747470999828234" target="_blank" rel="noopener">Ver no Google Maps ›</a>
+    </div>
+    <div class="fcol">
+      <h4>Peça e fale</h4>
+      <a href="#" data-wa="Olá! Vim pelo site do Seikan.">WhatsApp (54) 99988-8452</a>
+      <a href="https://seikan.memoriainformatica.com.br/" target="_blank" rel="noopener">Delivery online</a>
+      <a href="https://www.ifood.com.br/delivery/carazinho-rs/seikan-centro/60de37a9-8622-4528-aec2-7d1b7bea4d9d" target="_blank" rel="noopener">iFood · Seikan Centro</a>
+      <a href="https://www.instagram.com/__seikan/" target="_blank" rel="noopener">Instagram @__seikan</a>
+    </div>
+  </div>
+  <div class="wrap cred">© 2026 Seikan · Desenvolvido por <a href="https://zebubit.com.br" target="_blank" rel="noopener" class="zb">Zebubit</a></div>
+</footer>
+
+<div class="fixa" id="fixa"><a href="#" data-wa="Olá! Vim pelo site do Seikan e quero reservar uma mesa. Somos __ pessoas, para o dia __ às __h."><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg>Reservar minha mesa</a></div>
+
+<script>
+(function(){
+  var WHATS='5554999888452';
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href='https://wa.me/'+WHATS+'?text='+encodeURIComponent(a.getAttribute('data-wa'));
+    a.target='_blank'; a.rel='noopener';
+  });
+
+  // Header solido ao rolar
+  var hdr=document.getElementById('hdr');
+  function solid(){ hdr.classList.toggle('on', window.scrollY>40); }
+  window.addEventListener('scroll',solid,{passive:true}); solid();
+
+  // Menu mobile
+  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=document.body.classList.toggle('nav-open');
+    menu.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open);
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){
+    document.body.classList.remove('nav-open'); menu.classList.remove('open'); burger.setAttribute('aria-expanded',false);
+  });});
+
+  // Aberto agora? (horario de Carazinho = Brasilia)
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+    var dias={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}, d=dias[g('weekday')], m=(+g('hour')%24)*60+(+g('minute'));
+    var aberto=d!==0 && m>=19*60 && m<22*60+30;
+    var st=document.getElementById('status');
+    if(aberto){st.classList.add('aberto');st.lastChild.textContent='Aberto agora · até 22h30';}
+    else{st.lastChild.textContent=(d!==0&&m<19*60)?'Abre hoje às 19h':(d===6||d===0?'Abre segunda às 19h':'Abre amanhã às 19h');}
+    var hj=document.querySelector('#horas [data-d="'+d+'"]'); if(hj) hj.classList.add('hj');
+  }catch(e){}
+
+  // Barra fixa depois do hero
+  var fixa=document.getElementById('fixa'), alvo=document.getElementById('topo');
+  function barra(){ fixa.classList.toggle('on', alvo.getBoundingClientRect().bottom<0); }
+  window.addEventListener('scroll',barra,{passive:true}); barra();
+
+  // Secoes entrando ao rolar
+  var io='IntersectionObserver' in window ? new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.1}) : null;
+  document.querySelectorAll('.rv').forEach(function(el){ io?io.observe(el):el.classList.add('vis'); });
+
+  // Petalas de sakura no hero
+  var cv=document.getElementById('sakura');
+  if(cv && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var cx=cv.getContext('2d'),L,A,vis=true,pts=[];
+    function medir(){var r=Math.min(window.devicePixelRatio||1,2);L=cv.clientWidth;A=cv.clientHeight;cv.width=L*r;cv.height=A*r;cx.setTransform(r,0,0,r,0,0);}
+    medir(); window.addEventListener('resize',medir);
+    for(var i=0;i<30;i++) pts.push({x:Math.random(),y:Math.random(),v:.0005+Math.random()*.001,o:Math.random()*6.3,s:4+Math.random()*5,r:Math.random()*6.3,vr:(Math.random()-.5)*.03,a:.3+Math.random()*.45});
+    new IntersectionObserver(function(es){vis=es[0].isIntersecting; if(vis) requestAnimationFrame(desenha);}).observe(cv);
+    function petala(s){ cx.beginPath(); cx.moveTo(0,-s); cx.bezierCurveTo(s*.9,-s*.6,s*.7,s*.6,0,s); cx.bezierCurveTo(-s*.7,s*.6,-s*.9,-s*.6,0,-s); cx.fill(); }
+    function desenha(){ if(!vis) return; cx.clearRect(0,0,L,A);
+      pts.forEach(function(p){ p.y+=p.v; p.o+=.02; p.r+=p.vr; if(p.y>1.04){p.y=-.04;p.x=Math.random();}
+        cx.save(); cx.translate(p.x*L+Math.sin(p.o)*18,p.y*A); cx.rotate(p.r); cx.fillStyle='rgba(244,166,184,'+p.a+')'; petala(p.s); cx.restore(); });
+      requestAnimationFrame(desenha); }
+  }
+})();
+</script>
+</body>
+</html>
